@@ -1,0 +1,8 @@
+{
+  "name": "个人记账本",
+  "short_name": "记账本",
+  "start_url": "https://9494949767976.github.io/-hzl/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6"
+}
